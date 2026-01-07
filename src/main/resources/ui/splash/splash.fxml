@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.erp.ui.splash.SplashController"
+           stylesheets="@splash.css"
+           prefWidth="600"
+           prefHeight="350"
+           styleClass="splash-root">
+
+    <VBox alignment="CENTER" spacing="20">
+        <ImageView fitWidth="150" preserveRatio="true" styleClass="logo-glow">
+            <image>
+                <Image url="@/assets/fact_logo.png"/>
+            </image>
+        </ImageView>
+
+        <Label text="Go Beyond ERP" styleClass="app-title"/>
+        
+        <Region prefHeight="30"/>
+
+        <VBox alignment="CENTER" spacing="5" maxWidth="400">
+            <HBox alignment="CENTER_RIGHT">
+                <Label fx:id="progressLabel" text="Loading modules..." styleClass="progress-text"/>
+            </HBox>
+            <ProgressBar fx:id="progressBar" progress="0.0" prefWidth="400" styleClass="custom-progress-bar"/>
+            <Label text="v1.0.0 Licensed to Microace" styleClass="version-text"/>
+        </VBox>
+    </VBox>
+</StackPane>

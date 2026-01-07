@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.shape.Line?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.ui.login.LoginController"
+            stylesheets="@login.css"
+            prefWidth="900"
+            prefHeight="600"
+            styleClass="root-pane">
+
+    <center>
+        <HBox alignment="CENTER" styleClass="main-container">
+            
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS" styleClass="left-side">
+                <StackPane>
+                    <ImageView fitWidth="200" preserveRatio="true">
+                        <image>
+                            <Image url="@/assets/fact_logo.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+                <Label text="Go Beyond ERP" styleClass="tagline"/>
+            </VBox>
+
+            <VBox HBox.hgrow="ALWAYS" spacing="10" styleClass="right-side">
+                <padding>
+                    <Insets top="20" right="40" bottom="20" left="40"/>
+                </padding>
+
+                <HBox alignment="TOP_RIGHT">
+                    <Button text="X" styleClass="btn-close"/>
+                </HBox>
+
+                <Label text="User Login" styleClass="login-title"/>
+
+                <VBox spacing="2">
+                    <Label text="USER NAME" styleClass="field-label"/>
+                    <TextField fx:id="usernameField" styleClass="input-field, input-yellow"/>
+                </VBox>
+
+                <VBox spacing="2">
+                    <Label text="PASSWORD" styleClass="field-label"/>
+                    <PasswordField fx:id="passwordField" styleClass="input-field"/>
+                </VBox>
+
+                <VBox spacing="5">
+                    <padding>
+                        <Insets top="5" bottom="10"/>
+                    </padding>
+                    <CheckBox text="Remember Me" styleClass="checkbox-gray"/>
+                    <CheckBox text="Show What's New" styleClass="checkbox-gray"/>
+                    <HBox spacing="5" alignment="CENTER_LEFT">
+                        <CheckBox text="Launch" styleClass="checkbox-gray"/>
+                        <Label text="CXO" styleClass="text-cxo"/>
+                        <Label text="Control" styleClass="text-control"/>
+                        <Label text="Tower" styleClass="text-tower"/>
+                    </HBox>
+                </VBox>
+
+                <HBox spacing="15">
+                    <Button text="Login" onAction="#handleLogin" styleClass="btn-login" prefWidth="100"/>
+                    <Button text="Cancel" styleClass="btn-cancel" prefWidth="100" onAction="#handleCancel"/>
+                </HBox>
+            </VBox>
+        </HBox>
+    </center>
+
+    <bottom>
+        <VBox styleClass="bottom-container">
+            <padding>
+                <Insets top="0" right="20" bottom="10" left="20"/>
+            </padding>
+            
+            <Separator />
+            
+            <VBox spacing="2" styleClass="warning-box">
+                <padding>
+                    <Insets top="10" bottom="10"/>
+                </padding>
+                <Label text="WARNING : This system is for Authorised Users only" styleClass="warning-header"/>
+                <Label text="• Unauthorised access is strictly prohibited and violators will be prosecuted to the fullest extent of the law." styleClass="warning-text"/>
+                <Label text="• All access to this system is monitored and recorded. By accessing this system, you consent to such monitoring and recording." styleClass="warning-text" wrapText="true"/>
+                <Label text="• Any unauthorised access or attempted access may result in disciplinary action, including termination of employment, and may also be subject to civil and criminal penalties." styleClass="warning-text" wrapText="true"/>
+                <Label text="• If you are not an authorised user, please exit this system immediately." styleClass="warning-text"/>
+            </VBox>
+
+            <Separator />
+
+            <HBox alignment="CENTER" spacing="30">
+                <padding>
+                    <Insets top="10" bottom="10"/>
+                </padding>
+                <ImageView fitHeight="40" preserveRatio="true">
+                    <image><Image url="@/assets/4861375.png"/></image>
+                </ImageView>
+                <ImageView fitHeight="40" preserveRatio="true">
+                     <image><Image url="@/assets/partner2.png"/></image>
+                </ImageView>
+                <ImageView fitHeight="40" preserveRatio="true">
+                     <image><Image url="@/assets/partner3.png"/></image>
+                </ImageView>
+                 <ImageView fitHeight="40" preserveRatio="true">
+                     <image><Image url="@/assets/partner4.PNG"/></image>
+                </ImageView>
+            </HBox>
+
+            <Separator />
+
+            <HBox alignment="CENTER">
+                <padding>
+                    <Insets top="10"/>
+                </padding>
+                <Label text="SINGAPORE • MALAYSIA • PHILIPPINES • INDIA • NEPAL" styleClass="footer-text"/>
+            </HBox>
+
+        </VBox>
+    </bottom>
+
+</BorderPane>

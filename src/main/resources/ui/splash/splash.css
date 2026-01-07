@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.splash-root {
+    -fx-font-family: 'Poppins', sans-serif;
+    /* Deep Blue Gradient Background */
+    -fx-background-color: linear-gradient(to bottom right, #1a237e, #3949ab);
+    -fx-border-color: #ffffff;
+    -fx-border-width: 1px;
+}
+
+.app-title {
+    -fx-font-size: 24px;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-letter-spacing: 2px;
+}
+
+.logo-glow {
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.4), 20, 0.5, 0, 0);
+}
+
+.progress-text {
+    -fx-text-fill: #e8eaf6;
+    -fx-font-size: 12px;
+}
+
+.version-text {
+    -fx-text-fill: #9fa8da; /* Light faded blue */
+    -fx-font-size: 10px;
+    -fx-padding: 5 0 0 0;
+}
+
+/* --- Custom Progress Bar Styling --- */
+.custom-progress-bar {
+    -fx-pref-height: 8px;
+    -fx-accent: #00e676; /* Bright Green for progress */
+}
+
+.custom-progress-bar .track {
+    -fx-background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white track */
+    -fx-background-radius: 5px;
+}
+
+.custom-progress-bar .bar {
+    -fx-background-color: #2ecc71; /* Green bar */
+    -fx-background-radius: 5px;
+    -fx-background-insets: 0;
+}

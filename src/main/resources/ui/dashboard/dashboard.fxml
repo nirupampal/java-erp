@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.shape.Circle?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.erp.ui.dashboard.DashboardController"
+            stylesheets="@dashboard.css"
+            prefWidth="1280"
+            prefHeight="800">
+
+    <top>
+        <VBox>
+            <HBox alignment="CENTER_LEFT" styleClass="title-bar" spacing="10">
+                <padding><Insets top="5" right="10" bottom="5" left="10"/></padding>
+                <Label text="FACT ERP.NG" styleClass="app-logo-text"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="X" styleClass="win-btn"/>
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" styleClass="action-bar" spacing="15">
+                <padding><Insets top="5" right="15" bottom="5" left="15"/></padding>
+                
+                <Label text="HISAB SKY [16/07/2024 - 16/07/2025]" styleClass="company-label"/>
+                
+                <Region HBox.hgrow="ALWAYS"/>
+                
+                <HBox spacing="10" alignment="CENTER">
+                    <Button text="WhatsApp" styleClass="pill-btn, pill-green">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    <Button text="Cockpit" styleClass="pill-btn, pill-orange">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    <Button text="Web Cockpit" styleClass="pill-btn, pill-green">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    <Button text="Payroll" styleClass="pill-btn, pill-red">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                </HBox>
+            </HBox>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox styleClass="sidebar" prefWidth="250" spacing="0">
+            <Label text="System" styleClass="sidebar-header"/>
+
+            <ScrollPane fitToWidth="true" styleClass="sidebar-scroll" VBox.vgrow="ALWAYS">
+                <VBox spacing="0">
+                    <Button text="System Controls" styleClass="menu-item">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    <Button text="User Maintenance" styleClass="menu-item">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    <Button text="Change Password" styleClass="menu-item">
+                        <graphic><ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView></graphic>
+                    </Button>
+                    
+                    <Label text="Configuration" styleClass="menu-section-label"/>
+                    
+                    <Button text="Security Rights Grouping" styleClass="menu-item"/>
+                    <Button text="Alert Configuration" styleClass="menu-item"/>
+
+                    <Label text="Masters" styleClass="sidebar-header"/>
+                    <Button text="General Ledger/Cash/Bank" styleClass="menu-item"/>
+                    <Button text="Accounts Receivable" styleClass="menu-item"/>
+                    
+                    <Button text="FamilyWealthGuru" styleClass="menu-item, menu-highlight-yellow"/>
+                    <Button text="ComplianceGuru" styleClass="menu-item, menu-highlight-green"/>
+                    
+                    <Label text="CRM" styleClass="sidebar-header"/>
+                    <Button text="Inventory Warehousing" styleClass="menu-item"/>
+                </VBox>
+            </ScrollPane>
+
+            <HBox styleClass="sidebar-search-box">
+                <TextField promptText="Search Modules" styleClass="sidebar-search-field" HBox.hgrow="ALWAYS"/>
+                <Button text="🔍" styleClass="search-icon-btn"/>
+            </HBox>
+        </VBox>
+    </left>
+
+    <center>
+        <SplitPane orientation="VERTICAL" styleClass="content-split-pane" dividerPositions="0.6">
+            
+            <VBox styleClass="content-panel">
+                <HBox styleClass="panel-header" alignment="CENTER_LEFT">
+                    <Label text="PITABAS's Favourites" textFill="white" style="-fx-font-weight:bold;"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <TextField promptText="Global Search" prefWidth="200" styleClass="small-search"/>
+                </HBox>
+                
+                <FlowPane hgap="30" vgap="30" styleClass="icon-grid">
+                    <padding><Insets top="20" left="20"/></padding>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Cash / Bank\nVoucher Entry" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+                    
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Bank\nReconciliation" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Proforma Invoice\nQuotation Entry" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Sale Order\nEntry" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                     <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Sale Invoice\nEntry" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                     <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Purchase Invoice\nEntry" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+                </FlowPane>
+            </VBox>
+
+            <VBox styleClass="content-panel">
+                <HBox styleClass="panel-header" alignment="CENTER_LEFT">
+                    <Label text="Reports" textFill="white" style="-fx-font-weight:bold;"/>
+                </HBox>
+
+                <FlowPane hgap="30" vgap="30" styleClass="icon-grid">
+                    <padding><Insets top="20" left="20"/></padding>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Normal Trial\nBalance" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Profit &amp; Loss\nComplete" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+
+                    <VBox styleClass="icon-box" alignment="TOP_CENTER" spacing="5">
+                        <ImageView fitHeight="48" fitWidth="48"><Image url="@/assets/default.png"/></ImageView>
+                        <Label text="Ageing\nCustomers" textAlignment="CENTER" wrapText="true"/>
+                    </VBox>
+                </FlowPane>
+            </VBox>
+
+        </SplitPane>
+    </center>
+
+    <bottom>
+        <VBox>
+            <HBox alignment="CENTER" styleClass="status-ticker">
+                <ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView>
+                <Label text="FACT ERP.NG Subscription Plan has expired on 2nd August 2024 - Call immediately for renewal!" styleClass="ticker-text"/>
+            </HBox>
+
+            <HBox styleClass="footer-main" alignment="CENTER_LEFT" spacing="0">
+                
+                <Label text="FACT" styleClass="footer-brand"/>
+                <Label text="Version 7.0.5" styleClass="footer-version"/>
+                
+                <HBox alignment="CENTER_LEFT" spacing="5" styleClass="footer-user-section">
+                    <Label text="User : "/>
+                    <ImageView fitHeight="16" fitWidth="16"><Image url="@/assets/default.png"/></ImageView>
+                    <Label text="PITABAS" style="-fx-font-weight:bold;"/>
+                </HBox>
+                
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="Recurring" styleClass="footer-btn, btn-blue"/>
+                <Button text="PDC" styleClass="footer-btn, btn-purple"/>
+                <Button text="Alert Inbox" styleClass="footer-btn, btn-blue"/>
+                <Button text="NG Talk" styleClass="footer-btn, btn-orange"/>
+                <Button text="Switch User" styleClass="footer-btn, btn-red"/>
+                <Button text="Company" styleClass="footer-btn, btn-red"/>
+                <Button text="EXIT" styleClass="footer-btn, btn-dark-red" onAction="#handleLogout"/>
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>

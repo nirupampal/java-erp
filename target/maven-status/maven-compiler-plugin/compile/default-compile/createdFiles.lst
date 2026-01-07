@@ -1,0 +1,4 @@
+com\erp\ui\login\LoginController.class
+com\erp\ui\splash\SplashController.class
+com\erp\ui\dashboard\DashboardController.class
+com\erp\MainApp.class
